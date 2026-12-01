@@ -15,15 +15,15 @@ class Departement {
     return this.nom;
   }
 
-  public SetCode(newCode: string) {
+  public SetCode(newCode: string): void {
     this.code = newCode;
   }
 
-  public SetNom(newNom: string) {
+  public SetNom(newNom: string): void {
     this.nom = newNom;
   }
 
-  public Afficher() {
+  public Afficher(): void {
     console.log(this.code);
     console.log(this.nom.toUpperCase());
   }
